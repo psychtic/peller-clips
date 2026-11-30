@@ -871,7 +871,7 @@
    "message_id": 169,
    "file_id": "BAACAgQAAxkDAAOpawygnNZpYLbd0k78ugPFSzcOzjgAAmMiAAIht2BQsiu6sFdw2mI9BA",
    "sent_at": 1795989660,
-   "status": "pending"
+   "status": "skipped_daily_limit"
   },
   {
    "id": "clip_01M85V6337FTJSKEP1FVM4H49N",
@@ -880,7 +880,7 @@
    "message_id": 170,
    "file_id": "BAACAgQAAxkDAAOqawyhNYVHH_kparW6QsyOXfNj9-AAAmgiAAIht2BQZbpp78zu2Qw9BA",
    "sent_at": 1795989813,
-   "status": "pending"
+   "status": "skipped_daily_limit"
   }
  ],
  "warned_no_youtube": true
