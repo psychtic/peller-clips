@@ -933,7 +933,9 @@
    "message_id": 181,
    "file_id": "BAACAgQAAxkDAAO1aw6PYXbuuyXV4EHUyVHOQgvNpkYAAgchAAI_zHhQHDWwW3ehw349BA",
    "sent_at": 1796116321,
-   "status": "pending"
+   "status": "published",
+   "youtube_id": "MG16cua3G9M",
+   "published_at": 1796199182
   },
   {
    "id": "clip_01M8FAQGA9FVDDKVA36B1E9CTV",
@@ -942,7 +944,9 @@
    "message_id": 182,
    "file_id": "BAACAgQAAxkDAAO2aw6QKUkffQTod-xgPqvNGbFtgsQAAgghAAI_zHhQ76JVNrdThUY9BA",
    "sent_at": 1796116521,
-   "status": "pending"
+   "status": "published",
+   "youtube_id": "wYS7zOi-DVY",
+   "published_at": 1796199182
   },
   {
    "id": "clip_01M8FANC3Q3MF27TG6GGP2656T",
@@ -951,7 +955,9 @@
    "message_id": 183,
    "file_id": "BAACAgQAAxkDAAO3aw_ICo0pwrLbdP2RxzPXGd3V5zEAAggjAAIKf4BQvXyqNyVpifY9BA",
    "sent_at": 1796196362,
-   "status": "pending"
+   "status": "published",
+   "youtube_id": "9ieeu0M4Jn4",
+   "published_at": 1796199182
   },
   {
    "id": "clip_01M8D67QWWN69FCFHGQG76ACMB",
@@ -960,7 +966,9 @@
    "message_id": 184,
    "file_id": "BAACAgQAAxkDAAO4aw_I0nkTQc3EyWPJZ7FKWz5BenMAAgkjAAIKf4BQ91rEsUnRooM9BA",
    "sent_at": 1796196562,
-   "status": "pending"
+   "status": "published",
+   "youtube_id": "zg_xler-j0s",
+   "published_at": 1796199182
   }
  ],
  "warned_no_youtube": true
