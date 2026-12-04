@@ -977,7 +977,9 @@
    "message_id": 189,
    "file_id": "BAACAgQAAxkDAAO9axJ9XzELCAS5G181NEguzWqcAAHbAAKKHgACq_-RUPHoYZ5jdGmNPQQ",
    "sent_at": 1796373856,
-   "status": "pending"
+   "status": "published",
+   "youtube_id": "CNQFcWmULU8",
+   "published_at": 1796412246
   }
  ],
  "warned_no_youtube": true
