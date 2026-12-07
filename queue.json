@@ -988,7 +988,9 @@
    "message_id": 191,
    "file_id": "BAACAgQAAxkDAAO_axXdpjKUSeNE27trO20iwJanTZEAAtchAALrjqlQP05eDQFNqyY9BA",
    "sent_at": 1796595110,
-   "status": "pending"
+   "status": "published",
+   "youtube_id": "uFaRf_mqm5M",
+   "published_at": 1796608912
   }
  ],
  "warned_no_youtube": true
